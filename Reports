@@ -1,0 +1,26 @@
+# Financial & Sales Performance Analysis – Project Summary
+
+## Objective
+Analyze sales and profitability to understand business performance across regions, categories, and time periods.
+
+## Tools Used
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Excel Formulas
+- Slicers
+
+## Key Findings
+- Total Sales: 2,297,201
+- Total Profit: 286,397
+- Profit Margin: 12.47%
+
+## Analysis
+- Monthly sales and profit trends
+- Regional sales performance
+- Regional profitability
+- Category-based filtering
+- Year-based filtering
+
+## Conclusion
+An interactive Excel dashboard was developed to monitor financial performance and support data-driven business decisions.
